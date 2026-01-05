@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-01-05T22:09:40 IST" name="Default suite" finished-at="2026-01-05T22:10:35 IST" duration-ms="55058">
+    <groups>
+    </groups>
+    <test started-at="2026-01-05T22:09:40 IST" name="Default test" finished-at="2026-01-05T22:10:35 IST" duration-ms="55058">
+      <class name="com.runner.AdactinPositiveTest">
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:com.runner.AdactinPositiveTest@703580bf]" started-at="2026-01-05T22:09:40 IST" name="launchBrowser" finished-at="2026-01-05T22:09:44 IST" duration-ms="4213" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="loginTest()[pri:1, instance:com.runner.AdactinPositiveTest@703580bf]" started-at="2026-01-05T22:09:44 IST" name="loginTest" finished-at="2026-01-05T22:10:02 IST" duration-ms="17706" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+        <test-method signature="searchHotelTest()[pri:2, instance:com.runner.AdactinPositiveTest@703580bf]" started-at="2026-01-05T22:10:02 IST" name="searchHotelTest" finished-at="2026-01-05T22:10:07 IST" depends-on-methods="com.runner.AdactinPositiveTest.loginTest" duration-ms="5838" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchHotelTest -->
+        <test-method signature="selectHotelTest()[pri:3, instance:com.runner.AdactinPositiveTest@703580bf]" started-at="2026-01-05T22:10:07 IST" name="selectHotelTest" finished-at="2026-01-05T22:10:18 IST" depends-on-methods="com.runner.AdactinPositiveTest.searchHotelTest" duration-ms="10329" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- selectHotelTest -->
+        <test-method signature="bookHotelTest()[pri:4, instance:com.runner.AdactinPositiveTest@703580bf]" started-at="2026-01-05T22:10:18 IST" name="bookHotelTest" finished-at="2026-01-05T22:10:35 IST" depends-on-methods="com.runner.AdactinPositiveTest.selectHotelTest" duration-ms="16893" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bookHotelTest -->
+      </class> <!-- com.runner.AdactinPositiveTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
